@@ -1,9 +1,9 @@
 'use strict';
 // Immutable source version; caches are isolated by this app's deployment scope.
-const SOURCE_HASH = '52c5ebcc78afd2622f4085c808f2a55c8947bd03aae00da100c79f2ae8bdb23e';
+const SOURCE_HASH = '739751aace00e455a3282575cfe395c0e043d92a84ee1a71868484485a1d8773';
 const APP_BASE = new URL('./', self.registration.scope);
 const CACHE_PREFIX = 'merry-christmas-pwa-' + encodeURIComponent(APP_BASE.pathname) + '-';
-const CACHE_NAME = CACHE_PREFIX + SOURCE_HASH + '-github-flat-v1';
+const CACHE_NAME = CACHE_PREFIX + SOURCE_HASH + '-white-rose-v1';
 const INDEX_URL = new URL('index.html', APP_BASE).href;
 const REQUIRED_URLS = [
   'index.html', 'manifest.json',
